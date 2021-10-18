@@ -1,13 +1,13 @@
 # Fundamental Rule
 - 평일 오후 8시(20:00 ~ minimum 22:00)
-- 토요일 오후 3시~ (15:00 ~ )
-- 회의는 기본적으로 모든 사람의 의견이 필요할때 요청할 수 있다.
+- 일요일 오후 3시~ (15:00 ~ )
+- 회의는 누구나, 기본적으로 모든 사람의 의견이 필요할 때 언제든 요청할 수 있다.
 - merge는 모든 팀원이 자리에 없다면 진행하지 않는다. (= 반드시 모든 팀원이 자리에 있을 때만 merge 진행)
 - 파일명, 폴더명에 이름 작성 간 공백은 '_' '언더바' 로 표현 한다.
 - 카멜 네이밍을 디폴트로 한다. 컴포넌트는 파스칼 네이밍을 따른다._(ex. 복합명사일 경우, Community + Page = CommunityPage)_
 
 # 브랜치 이름 형식
-- feature/명사 형식으로 표현한다. _ex)feature/login, feature/community_
+- feature/'컴포넌트 명'의 형식으로 표현한다. _ex)feature/login, feature/community
 
 # Pull Request 형식
 _`[Client]/edit: readme/문장수정`
