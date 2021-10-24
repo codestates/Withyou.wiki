@@ -1,7 +1,7 @@
 # 프로젝트 소개:
 # LOGO
-![Withyou_logo](https://user-images.githubusercontent.com/75522130/138591473-e14283f6-9a17-4899-9010-032f4de81234.png)
-![Withyou_web_icon](https://user-images.githubusercontent.com/75522130/138591469-489d70ad-3c47-44aa-bcb0-27cdb7e0d082.png)
+![Withyou_logo](https://user-images.githubusercontent.com/75522130/138591605-bf2f8163-9e43-41a0-95df-414d76c26edb.png)
+![Withyou_web_icon](https://user-images.githubusercontent.com/75522130/138591607-bad6ab34-2eb0-4646-9f82-cd1f9411e333.png)
 
 # About
 ## Coming Soon
