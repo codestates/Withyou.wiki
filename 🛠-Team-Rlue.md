@@ -7,7 +7,8 @@
 - 카멜 네이밍을 디폴트로 한다. 컴포넌트는 파스칼 네이밍을 따른다._(ex. 복합명사일 경우, Community + Page = CommunityPage)_
 
 # 브랜치 이름 형식
-- feature/'기능이름'의 형식으로 표현한다. _ex)feature/login, feature/community
+- feature/'기능이름'의 형식으로 표현한다. 
+>ex)feature/login, feature/community
 
 # Pull Request 형식
 _`[Client]/edit: readme/문장수정`
