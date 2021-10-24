@@ -1,2 +1,1 @@
-[API](https://app.gitbook.com/s/sXteM0gTjQo1Ahajf2FH/card)
-### [a]
+# Link: [API](https://app.gitbook.com/s/sXteM0gTjQo1Ahajf2FH/card)
