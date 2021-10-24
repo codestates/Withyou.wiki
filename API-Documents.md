@@ -1,14 +1,2 @@
 # API
-## Link: Coming Soon
-
-## Auth
-Coming Soon
-
-## Cocktail
-Coming Soon
-
-## Community
-Coming Soon
-
-## MyPage
-Coming Soon
+## Link: https://app.gitbook.com/s/sXteM0gTjQo1Ahajf2FH/card
