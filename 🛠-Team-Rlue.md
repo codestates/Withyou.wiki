@@ -8,17 +8,17 @@
 
 # 브랜치 이름 규칙
 - feature/'기능이름'의 형식으로 표현한다. 
-> 예시) feature/login, feature/community
+> feature/login, feature/community
 
 # Commit 메시지 규칙
 - 첫글자는 대문자로 작성한다.
 - 동작_기능 형식으로 작성한다.
-> 예시) Add_login , Fix_mainpage
+>  Add_login , Fix_mainpage
 
 # PR 작성 규칙
--[Client / Server]/동작: 기능
-> 예시) [Client]/add: login
-> 예시) [Server]/fix: logout
+- [Client / Server]/동작: 기능
+> [Client]/add: login
+> [Server]/fix: logout
 
 # id, className 규칙
 > nav-container , nav-title
