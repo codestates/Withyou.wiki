@@ -9,7 +9,5 @@
   * [DB Schema](https://github.com/codestates/partim05project01/wiki/DB-Schema)
   * [Prototype](https://github.com/codestates/partim05project01/wiki/Prototype)
   * [UI Design](https://github.com/codestates/partim05project01/wiki/UI-Design)
-  * [Wireframe](https://github.com/codestates/partim05project01/wiki/Wireframe)
   * [Final App Screen](https://github.com/codestates/partim05project01/wiki/Final-App-Screen)
   * [API](https://github.com/codestates/partim05project01/wiki/API-Documents)
-  * [Flow Chart](https://github.com/codestates/partim05project01/wiki/Flow-Chart)
