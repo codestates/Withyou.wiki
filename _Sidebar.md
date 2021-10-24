@@ -2,7 +2,7 @@
 
 - [팀](https://github.com/codestates/partim05project01/wiki/Roles)
   - [Worklog](https://github.com/codestates/partim05project01/wiki/Roles)
-  - [팀 규칙](https://github.com/codestates/partim05project01/wiki/%F0%9F%9B%A0-Team-Rlue)
+  - [Team Rule](https://github.com/codestates/partim05project01/wiki/%F0%9F%9B%A0-Team-Rlue)
 
 * [기획](https://github.com/codestates/partim05project01/wiki/Requirements)
   * [Requirements](https://github.com/codestates/partim05project01/wiki/Requirements)
