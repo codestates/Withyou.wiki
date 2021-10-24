@@ -10,7 +10,7 @@
 - feature/'기능이름'의 형식으로 표현한다. 
 >ex)feature/login, feature/community
 
-# Pull Request 형식
+# Pull Request 제목 형식
 _`[Client]/edit: readme/문장수정`
 `[작업구분]/edit: 파일명, 간략한 작업내용`
 - commit message 작성 시, 예시의 Format을 따른다.
@@ -19,17 +19,9 @@ _`[Client]/edit: readme/문장수정`
 - Comment에 작업 내용의 상세 디테일을 첨가한다.
 
 # Commit 규칙
-- Commit 제목의 첫글자는 영문 대문자로 작성, PR에서 Comment는 한글로 작성한다. (프로젝트 간 추가적인 표현이 필요할 경우, 디스코드 프로젝트 채널에 자유롭게 의견을 제시한다.)
-  - 현재사용: Add, Fix, Update
-  - 최초 생성: Add_ `Add login page(Sign up, delete account)`_
-  - Erorr 혹은 Bug 있는 파일 수정: Fix
-  - 기존 파일의 수정 후: Update
-- 제목과 본문을 한 줄 띄워 분리하기
-- 제목은 영문 기준 50자 이내로
-- 제목 첫글자를 대문자로
-- 제목 끝에 . 금지
-- 제목은 명령조로 동사로 적고 제목과 본문에 : 쓰지 않기
-- 본문은 어떻게 보다 무엇을, 왜에 맞춰 작성하기
+- 첫글자는 대문자로 작성한다.
+- 동작_기능 형식으로 작성한다.
+> 예시) Add_login , Fix_mainpage
 
 참고예시)
 
