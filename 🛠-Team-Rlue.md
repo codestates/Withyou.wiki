@@ -13,9 +13,11 @@
 >  Add_login , Fix_mainpage
 
 # PR 작성 규칙
-- [Client / Server]/동작: 기능
-> [Client]/add: login
-> [Server]/fix: logout
+- 동사 기능구현으로 작성한다.
+- Commit 메시지 규칙과 동일하다.
+  - 첫글자는 대문자로 작성한다.
+  - 동작_기능 형식으로 작성한다.
+  >  Add_login , Fix_mainpage
 
 # id, className 규칙
 > nav-container , nav-title
