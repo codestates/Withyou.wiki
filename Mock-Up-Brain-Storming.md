@@ -1,7 +1,7 @@
 ## Link: https://www.figma.com/file/b85KWA70UTP6v9YtHL2Cwm/Final_Project?node-id=0%3A1
 
 ## NOTICE: 본 자료들은 치열한 고민과 아이디어 회의 기록들입니다.
-깔끔한 _최종 목업 및 UI_는 '[UI Design](https://github.com/codestates/partim05project01/wiki/UI-Design)'을 참고 바랍니다.
+깔끔한 **최종 목업 및 UI**는 '[**UI Design**](https://github.com/codestates/partim05project01/wiki/UI-Design)'을 참고 바랍니다.
 
 ### Logo Design
 ![lOGO](https://user-images.githubusercontent.com/75522130/138812356-459f5b91-e954-40ef-8f97-a777d139522a.png)
