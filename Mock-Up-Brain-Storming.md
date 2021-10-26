@@ -51,6 +51,6 @@
 ![14](https://user-images.githubusercontent.com/75522130/138812436-5da2b69f-4aa0-499d-9686-54adefb7492f.png)
 
 ### 로그인/회원가입
-![1](https://user-images.githubusercontent.com/75522130/138815066-ef97db95-93e5-4c76-ba26-ea05a013cf23.png)
-![2](https://user-images.githubusercontent.com/75522130/138815072-4cde124a-a783-49e3-a9e9-37f249fb6602.png)
-![3](https://user-images.githubusercontent.com/75522130/138815075-25501c15-418c-4a09-a84d-2adf2c951233.png)
+![1](https://user-images.githubusercontent.com/75522130/138815386-be6ba03f-ac51-4b79-89d1-008270b1833f.png)
+![2](https://user-images.githubusercontent.com/75522130/138815378-faa927c5-0f3b-4db9-a37f-83cba0de3c60.png)
+![3](https://user-images.githubusercontent.com/75522130/138815383-e79cc55f-70b8-487f-aa5b-477b35b54c5c.png)
