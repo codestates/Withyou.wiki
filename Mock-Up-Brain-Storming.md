@@ -1,4 +1,4 @@
-## Link: https://www.figma.com/file/b85KWA70UTP6v9YtHL2Cwm/Final_Project?node-id=0%3A1
+## Link: [Figma](https://www.figma.com/file/b85KWA70UTP6v9YtHL2Cwm/Final_Project?node-id=0%3A1)
 
 ## NOTICE: 본 자료들은 치열한 고민과 아이디어 회의 기록들입니다.
 깔끔한 **최종 목업 및 UI**는 '[**UI Design**](https://github.com/codestates/partim05project01/wiki/UI-Design)'을 참고 바랍니다.
