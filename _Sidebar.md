@@ -6,7 +6,7 @@
 
 * [기획](https://github.com/codestates/partim05project01/wiki/Requirements)
   * [Requirements](https://github.com/codestates/partim05project01/wiki/Requirements)
-  * [Mock Up Brain Storming 기획](https://github.com/codestates/Withyou/wiki/Mock-Up-Brain-Storming)
+  * [Mock Up Brain Storming](https://github.com/codestates/Withyou/wiki/Mock-Up-Brain-Storming)
   * [UI Design](https://github.com/codestates/partim05project01/wiki/UI-Design)
   * [DB Schema](https://github.com/codestates/partim05project01/wiki/DB-Schema)
   * [API](https://github.com/codestates/partim05project01/wiki/API-Documents)
