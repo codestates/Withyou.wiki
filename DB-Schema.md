@@ -1,1 +1,1 @@
-schema
+https://dbdiagram.io/d/61751c2c6239e146477f9008
