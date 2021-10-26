@@ -6,8 +6,8 @@
 
 * [기획](https://github.com/codestates/partim05project01/wiki/Requirements)
   * [Requirements](https://github.com/codestates/partim05project01/wiki/Requirements)
-  * [DB Schema](https://github.com/codestates/partim05project01/wiki/DB-Schema)
-  * [Prototype](https://github.com/codestates/partim05project01/wiki/Prototype)
   * [UI Design](https://github.com/codestates/partim05project01/wiki/UI-Design)
-  * [Final App Screen](https://github.com/codestates/partim05project01/wiki/Final-App-Screen)
+  * [DB Schema](https://github.com/codestates/partim05project01/wiki/DB-Schema)
   * [API](https://github.com/codestates/partim05project01/wiki/API-Documents)
+  * [Prototype](https://github.com/codestates/partim05project01/wiki/Prototype)
+  * [Final App Screen](https://github.com/codestates/partim05project01/wiki/Final-App-Screen)
